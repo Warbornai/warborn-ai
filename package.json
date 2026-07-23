@@ -17,6 +17,7 @@
     "@warborn/config": "^0.1.0",
     "@warborn/runtime": "^0.1.0",
     "@warborn/sdk": "^0.1.0",
-    "@warborn/plugin-sdk": "^0.1.0"
+    "@warborn/plugin-sdk": "^0.1.0",
+    "@warborn/cli": "^0.1.0"
   }
 }
