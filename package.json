@@ -11,5 +11,8 @@
     "test": "echo \"Running tests for @warborn/ai...\""
   },
   "author": "Warborn Technologies",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@warborn/types": "^0.1.0"
+  }
 }
