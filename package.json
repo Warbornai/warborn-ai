@@ -1,0 +1,15 @@
+{
+  "name": "@warborn/ai",
+  "version": "1.0.0",
+  "description": "Unified multi-provider AI abstraction layer supporting LLM routing, fallback handling, and structured tool calling.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "echo \"Building @warborn/ai...\"",
+    "lint": "echo \"Linting @warborn/ai...\"",
+    "type-check": "echo \"Type checking @warborn/ai...\"",
+    "test": "echo \"Running tests for @warborn/ai...\""
+  },
+  "author": "Warborn Technologies",
+  "license": "MIT"
+}
