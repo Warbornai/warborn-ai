@@ -13,6 +13,7 @@
   "author": "Warborn Technologies",
   "license": "MIT",
   "dependencies": {
-    "@warborn/types": "^0.1.0"
+    "@warborn/types": "^0.1.0",
+    "@warborn/config": "^0.1.0"
   }
 }
