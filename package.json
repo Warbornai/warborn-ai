@@ -15,6 +15,7 @@
   "dependencies": {
     "@warborn/types": "^0.1.0",
     "@warborn/config": "^0.1.0",
-    "@warborn/runtime": "^0.1.0"
+    "@warborn/runtime": "^0.1.0",
+    "@warborn/sdk": "^0.1.0"
   }
 }
