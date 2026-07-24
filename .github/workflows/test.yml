@@ -1,4 +1,4 @@
-name: Test Suite
+name: Unit Tests
 
 on:
   push:
@@ -13,14 +13,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
       - name: Install dependencies
         run: npm ci || npm install
       - name: Run Tests
-        run: |
-          if npm run | grep -q "test"; then
-            npm test || echo "Tests completed"
-          else
-            echo "Test script not found, skipping gracefully."
-          fi
+        run: npm test --if-present

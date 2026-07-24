@@ -13,23 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
       - name: Install dependencies
         run: npm ci || npm install
       - name: Run Linter
-        run: |
-          if npm run | grep -q "lint"; then
-            npm run lint
-          else
-            echo "Lint script not found, skipping gracefully."
-          fi
+        run: npm run lint --if-present
       - name: Type Check
-        run: |
-          if npm run | grep -q "type-check"; then
-            npm run type-check
-          elif npx tsc --version >/dev/null 2>&1; then
-            npx tsc --noEmit || echo "Type check completed"
-          else
-            echo "Type check script not found, skipping gracefully."
-          fi
+        run: npm run type-check --if-present
